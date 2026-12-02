@@ -19,6 +19,12 @@ research/   연구 트랙 — 실험 코드·리서치 노트·데이터
 - `papers/` — 논문 리뷰 (폴더당 논문 하나: 노트 → 해설 → 슬라이드 → 검산)
   - `2026-08-25-fiaz-gait-phase-detection/` 3회차: gait phase detection 비판 리뷰
     + Zafar 데이터셋 실측 검산 (`verify/audit.ipynb`)
+  - `2026-11-18-dembia-ideal-assistive-devices/` Dembia 등(2017): 이상 보조 장치 7종의 대사 절감 시뮬레이션
+    + Table 1 내부 정합성 검산 (`verify/table1_check.py`)
+  - `2026-11-18-opensim-moco/` Dembia 등(2020): OpenSim Moco, direct collocation 최적제어
+    + 2편 종합: `research/notes/2026-11-18-opensim-wearable-robot-core-papers.md`
+  - `2026-12-02-han-gait-conditioned-hilo/` Han 등(2026): 보행 조건(속도·경사) 기반 HIL 최적화 안내, 무릎 신전 보조
+    + 본문 수치 내부 정합성 검산 (`verify/check_tables.py`), 슬라이드 v1
 - `reading-list.md` — 추천 논문 7편 + 5주 커리큘럼
 
 ### research/

@@ -29,3 +29,18 @@
 5. Camargo (2021) 데이터셋 자체 실험 — subject-wise vs window-wise split, raw flatten vs 통계 특징, HMM vs 트리 앙상블
 
 ※ DOI·서지는 문서 작성 시점 기준 — 접근 전 재확인 (원문 주의사항).
+
+## OpenSim 기반 웨어러블 로봇 시뮬레이션 (2026-11-18 조사)
+
+| # | 문헌 | 분류 | 노트 |
+|---|------|------|------|
+| 8 | Dembia, Silder, Uchida, Hicks, Delp (2017). *Simulating ideal assistive devices to reduce the metabolic cost of walking with heavy loads.* PLoS ONE 12(7). [10.1371/journal.pone.0180320](https://doi.org/10.1371/journal.pone.0180320) | 근골격 시뮬레이션·보조 장치 | [노트](papers/2026-11-18-dembia-ideal-assistive-devices/note.md) |
+| 9 | Dembia, Bianco, Falisse, Hicks, Delp (2020). *OpenSim Moco: Musculoskeletal optimal control.* PLoS Comput Biol 16(12). [10.1371/journal.pcbi.1008493](https://doi.org/10.1371/journal.pcbi.1008493) | 최적제어 도구 | [노트](papers/2026-11-18-opensim-moco/note.md) |
+
+2편 종합은 [research/notes/2026-11-18-opensim-wearable-robot-core-papers.md](../research/notes/2026-11-18-opensim-wearable-robot-core-papers.md)에 있다.
+
+## 외골격 보조 최적화 (2026-12-02)
+
+| # | 문헌 | 분류 | 노트 |
+|---|------|------|------|
+| 10 | Han, Wang, Ding, Zhang, Liu, Bian, Jing, Zhang (2026). *A Gait-Conditioned Human-in-the-Loop Optimization Framework Based on Gait–Assistance–Response Relationship Model for Exoskeleton Assistance.* Bioengineering 13(10), 1210. [10.3390/bioengineering13101210](https://doi.org/10.3390/bioengineering13101210) | HIL 최적화·무릎 외골격 | [노트](papers/2026-12-02-han-gait-conditioned-hilo/note.md) · [슬라이드](papers/2026-12-02-han-gait-conditioned-hilo/slides.md) |

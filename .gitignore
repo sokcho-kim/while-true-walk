@@ -3,3 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 research/data/*
 !research/data/README.md
+
+# Marp 변환 산출물 (slides.md가 정본)
+study/papers/**/slides.pptx
+study/papers/**/slides.html
